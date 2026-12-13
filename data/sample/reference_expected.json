@@ -1,0 +1,28 @@
+{
+  "synthetic": true,
+  "review_date": "2027-01-08",
+  "group": {
+    "product_code": "DIAPER-5",
+    "unit_of_measure": "each"
+  },
+  "confirmed_due_lines": 2,
+  "confirmed_expected_quantity": 750,
+  "valid_matched_received_quantity": 550,
+  "confirmed_outstanding_quantity": 200,
+  "due_line_fill_rate": 0.7333333333333333,
+  "on_time_complete_lines": 1,
+  "on_time_complete_denominator": 2,
+  "on_time_complete_rate": 0.5,
+  "pending_excluded_quantity": 800,
+  "unplanned_receipt_ids": [
+    "WALK-001"
+  ],
+  "unknown_reference_receipt_ids": [
+    "BADREF-001"
+  ],
+  "expected_status": {
+    "DL-001": "overdue_partial",
+    "DL-002": "completed_on_time",
+    "DL-003": "pending_not_due"
+  }
+}

@@ -1,0 +1,4 @@
+expected_line_id,source_name,source_type,commitment_status,expected_date,product_code,unit_of_measure,expected_quantity,notes
+DL-001,Community Drive A,donation,confirmed,2027-01-05,DIAPER-5,each,500,Synthetic confirmed donation
+DL-002,Community Drive B,donation,confirmed,2027-01-07,DIAPER-5,each,250,Synthetic confirmed donation
+DL-003,Community Drive C,donation,pending,,DIAPER-5,each,800,Synthetic unconfirmed pledge

@@ -1,0 +1,6 @@
+receipt_line_id,expected_line_id,receipt_date,product_code,unit_of_measure,received_quantity,receipt_reference,notes,source_label
+RC-001,DL-001,2027-01-04,DIAPER-5,each,200,SHIFT-A,Synthetic partial arrival,Community Drive A
+RC-002,DL-001,2027-01-07,DIAPER-5,each,100,SHIFT-B,Synthetic partial arrival,Community Drive A
+RC-003,DL-002,2027-01-07,DIAPER-5,each,250,SHIFT-B,Synthetic completed donation,Community Drive B
+WALK-001,,2027-01-08,HYGIENE-KIT,each,35,WALK-IN,Synthetic unsolicited goods,Walk-in community donation
+BADREF-001,DL-999,2027-01-06,DIAPER-5,each,40,SHIFT-A,Synthetic unknown-reference error,Community Drive X
